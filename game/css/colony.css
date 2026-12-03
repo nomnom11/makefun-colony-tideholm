@@ -1,0 +1,8 @@
+/* Tideholm — colony sim styles. All UI is drawn on canvas; this only frames the page. */
+html, body { margin: 0; padding: 0; background: #0d1b26; height: 100%; }
+#app { width: 1280px; margin: 0 auto; position: relative; }
+#game { display: block; width: 1280px; height: 720px; background: #1d4e5f; }
+#hint {
+  position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+  color: #9fc3d4; font: 13px/26px system-ui, sans-serif; letter-spacing: .02em;
+}
